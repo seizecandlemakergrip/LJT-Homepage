@@ -26,14 +26,14 @@ I am a first-year PhD candidate at the HKUST NLP Group, Hong Kong University of 
 - **Research Intern**, Shanghai AI Lab (June 2023–December 2023)
   - Advisor: Prof. Yu Cheng
 
-## Research Focus and Interests
+## Research Focus and Skills
 
 My research focuses on natural language processing and machine learning.
 
 - Natural Language Processing
 - Machine Learning
 
-My research interests include:
+## Research Interests
 
 - LLM Reasoning and Reinforcement Learning
 - Hallucination in Vision-Language Models (VLM)
