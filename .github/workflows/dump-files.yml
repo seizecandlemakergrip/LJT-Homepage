@@ -1,0 +1,40 @@
+name: dump-files
+on:
+  workflow_dispatch:
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dump template files
+        run: |
+          for f in \
+            _config.yml \
+            _data/authors.yml \
+            _data/navigation.yml \
+            _pages/about.md \
+            _pages/publications.html \
+            _pages/talks.html \
+            _pages/teaching.html \
+            _pages/portfolio.html \
+            _pages/cv.md \
+            _pages/archive-layout-with-content.md \
+            _pages/non-menu-page.md \
+            _pages/markdown.md \
+            _pages/sitemap.md \
+            _pages/terms.md \
+            _publications/2025-06-08-paper-title-number-5.md \
+            _publications/2009-10-01-paper-title-number-1.md \
+            _publications/2024-02-17-paper-title-number-4.md \
+            _includes/author-profile.html \
+            _includes/archive-single.html \
+            _layouts/default.html \
+            _layouts/splash.html \
+            _layouts/archive.html \
+            _layouts/single.html \
+            .github/workflows/jekyll.yml ; do
+            echo "===== FILE: $f ====="
+            cat "$f"
+            echo
+            echo "===== END: $f ====="
+          done
