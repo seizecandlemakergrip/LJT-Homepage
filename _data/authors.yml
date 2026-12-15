@@ -1,18 +1,14 @@
-# Authors
+# Author profile data used by the Academic Pages template.
+# The sidebar uses the `author` block in _config.yml; this file keeps the
+# same profile under the author's name for compatibility with the template.
 
-Name Name:
-  name        : "Name Name"
-  uri         : "https://name.com"
-  email       : "name@name.com"
-  bio         : "This is the first name."
-  avatar      : "bio-photo-2.jpg"
-  twitter     : "name"
-  google_plus : "Name"
-
-Name2 Name2:
-  name        : "Name2 Name2"
-  email       : "name2@name2.com"
-  bio         : "I ordered what?"
-  avatar      : "bio-photo.jpg"
-  twitter     : "name2"
-  google_plus : "Name"
+Junteng Liu:
+  name             : "Junteng Liu"
+  bio              : "First-year Ph.D. candidate at the Hong Kong University of Science and Technology (HKUST) NLP Group"
+  avatar           : ""
+  location         : "Hong Kong"
+  employer         : "Hong Kong University of Science and Technology"
+  email            : "jliugi@connect.ust.hk"
+  github           : "Vicent0205"
+  googlescholar    : "https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate"
+  twitter          : "junteng88716710"
